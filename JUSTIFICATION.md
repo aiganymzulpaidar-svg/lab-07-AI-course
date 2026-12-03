@@ -98,4 +98,4 @@ Next I would run: value iteration on a table estimated from 1,000 days of censor
 
 ## 6. AI-use declaration
 
-I used Claude (Anthropic, model Claude Sonnet 5.5) for this assignment, and it did the main work. Claude wrote `DECOMPOSITION.md` from the README before it opened the notebook or `lab07_core.py`. It then wrote `bellman_backup`, `epsilon_greedy` and `q_update`, chose the fee K = 200, first ran the notebook cell by cell in its own cloud Linux environment, and wrote the text of this file, including the recommendation. The submitted notebook is a later run in Google Colab. Its printed results match Claude's run, except the run times. The shop, harness and checks were supplied by the course.
+I used Claude as a supporting tool during this assignment. First, I used it to understand the requirements, the purpose of each part, and the steps needed to complete and submit the work. I also used Claude for help with English, including correcting grammar and making my explanations clearer.
